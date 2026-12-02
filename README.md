@@ -147,17 +147,31 @@ Portfolio/
 
 ### 1. Run Local HTTP Server
 ```bash
-# Using Python 3:
+# Using npm script:
+npm run serve
+
+# Or directly with Python 3:
 python -m http.server 8000
 ```
 Open [http://localhost:8000](http://localhost:8000) in your browser.
 
 ### 2. Regenerate 1-Page ATS Resume PDF
 ```bash
+# Using npm script:
+npm run generate-resume
+
+# Or directly with Python:
 python scripts/generate_resume_pdf.py
 ```
 
-### 3. Deploy to Vercel
+### 3. Verify Syntax & PDF Output
+```bash
+node -c data/portfolio-data.js
+node -c data/resume-data.js
+node -c js/modules/resume-modal.js
+```
+
+### 4. Deploy to Vercel
 ```bash
 npx vercel --prod
 ```
