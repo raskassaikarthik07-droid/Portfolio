@@ -6,6 +6,14 @@
 
 A high-performance, fluid 60fps interactive portfolio for **Raskas Sai Karthik**, second-year Computer Science Engineering undergraduate at **KL University, Hyderabad** (Roll No: `2510030295`, CGPA: `9.6`). Built with modern geometric typography, dark obsidian/charcoal surfaces, acid-lime (`#A5FF50`) accents, and responsive layout scaling across all devices.
 
+**Quick Navigation:** [Live Deployments](#-live-deployments) &bull; [Candidate Overview](#-candidate-overview) &bull; [Academic Credentials](#-academic-credentials--standing) &bull; [Certifications](#-industry-certifications--job-simulations) &bull; [Skills](#-core-technical-skills) &bull; [Projects](#-verified-github-repositories--deployments) &bull; [Local Development](#️-local-development)
+
+---
+
+## 🎯 Career Objective
+
+> *"I am a second-year Computer Science Engineering student passionate about technology and problem-solving. I have skills in Java, C, Python, Machine Learning, front-end development, data analysis, and AI tools. I enjoy learning new technologies, building practical solutions, and turning ideas into useful projects. My goal is to gain real-world experience and grow as a skilled technology professional."*
+
 ---
 
 ## 🌐 Live Deployments
