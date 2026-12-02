@@ -100,6 +100,15 @@ A high-performance, fluid 60fps interactive portfolio for **Raskas Sai Karthik**
 
 ---
 
+## ⚡ Performance & Accessibility
+
+- **Hardware-Accelerated Motion:** Transitions animate GPU-composited properties (`transform`, `opacity`) for smooth 60fps rendering.
+- **Reduced Motion Support:** Honors `prefers-reduced-motion` media queries by disabling non-essential animations.
+- **Responsive Across Viewports:** Tested across mobile (`375px`), tablet (`768px`), and wide desktop (`1440px+`) with `overflow-x: clip` preventing horizontal scroll.
+- **Keyboard-First Navigation:** Supports `Ctrl / Cmd + K` for the Command Palette, `Ctrl + ~` for the interactive terminal, and `Esc` to dismiss modals.
+
+---
+
 ## 📂 Project Structure
 
 ```text
