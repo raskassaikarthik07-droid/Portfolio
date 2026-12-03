@@ -109,6 +109,18 @@ A high-performance, fluid 60fps interactive portfolio for **Raskas Sai Karthik**
 
 ---
 
+## 🎨 Design Tokens & Visual System
+
+| Token | Hex Value | Usage |
+| :--- | :--- | :--- |
+| **Background Obsidian** | `#0D0E14` | Primary dark canvas backdrop |
+| **Charcoal Surface** | `#17181E` | Cards, modals, and terminal panels |
+| **Crisp Light** | `#FFFFFF` / `#F1F1F1` | Editorial light panels & ATS resume sheet |
+| **Acid Lime Accent** | `#A5FF50` | Primary CTAs, highlights, and active indicators |
+| **Muted Ink** | `#737373` / `#D5D5D5` | Secondary copy and subtle borders |
+
+---
+
 ## 📂 Project Structure
 
 ```text
