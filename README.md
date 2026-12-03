@@ -6,7 +6,7 @@
 
 A high-performance, fluid 60fps interactive portfolio for **Raskas Sai Karthik**, second-year Computer Science Engineering undergraduate at **KL University, Hyderabad** (Roll No: `2510030295`, CGPA: `9.6`). Built with modern geometric typography, dark obsidian/charcoal surfaces, acid-lime (`#A5FF50`) accents, and responsive layout scaling across all devices.
 
-**Quick Navigation:** [Live Deployments](#-live-deployments) &bull; [Candidate Overview](#-candidate-overview) &bull; [Academic Credentials](#-academic-credentials--standing) &bull; [Certifications](#-industry-certifications--job-simulations) &bull; [Skills](#-core-technical-skills) &bull; [Projects](#-verified-github-repositories--deployments) &bull; [Local Development](#️-local-development)
+**Quick Navigation:** [Live Deployments](#-live-deployments) &bull; [Candidate Overview](#-candidate-overview) &bull; [Academic Credentials](#-academic-credentials--standing) &bull; [Certifications](#-industry-certifications--job-simulations) &bull; [Skills](#-core-technical-skills) &bull; [Projects](#-verified-github-repositories--deployments) &bull; [Design System](#-design-tokens--visual-system) &bull; [Local Development](#️-local-development)
 
 ---
 
@@ -187,6 +187,15 @@ node -c js/modules/resume-modal.js
 ```bash
 npx vercel --prod
 ```
+
+---
+
+## 📬 Contact & Availability
+
+- **Availability:** Open for Software Engineering, Machine Learning, and Data Systems internships.
+- **Email:** [raskas.saikarthik07@gmail.com](mailto:raskas.saikarthik07@gmail.com)
+- **Phone:** `+91 9494681618`
+- **LinkedIn:** [linkedin.com/in/raskas-sai-karthik-7b3746378](https://www.linkedin.com/in/raskas-sai-karthik-7b3746378/)
 
 ---
 
