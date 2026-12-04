@@ -187,6 +187,7 @@ node -c js/modules/resume-modal.js
 ```bash
 npx vercel --prod
 ```
+Static routing (`outputDirectory: "."`, `cleanUrls: true`) and PDF headers (`Content-Type: application/pdf`, `Karthik_Resume.pdf` filename) are configured in `vercel.json`.
 
 ---
 
