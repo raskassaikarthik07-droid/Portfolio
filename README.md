@@ -92,7 +92,7 @@ A high-performance, fluid 60fps interactive portfolio for **Raskas Sai Karthik**
 3. **Command Palette (`Ctrl / Cmd + K`):**
    - Instant keyboard navigation across sections, verified projects, resume viewer, social profiles, and CLI terminal.
 4. **Interactive CLI Terminal (`Ctrl + ~`):**
-   - Built-in developer terminal supporting `about`, `projects`, `skills`, `resume`, `journey`, `whoami`, `contact`, `clear`, and `coffee`.
+   - Built-in developer terminal supporting `help`, `about`, `projects`, `skills`, `resume`, `journey`, `whoami`, `status`, `contact`, `clear`, and `coffee`.
 5. **Interactive Project Case Studies:**
    - Filterable catalog with in-depth modals breaking down architectural problem, solution, tech stack, challenges, and measured impact.
 6. **Continuous Deployment Pipeline:**
