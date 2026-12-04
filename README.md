@@ -6,7 +6,7 @@
 
 A high-performance, fluid 60fps interactive portfolio for **Raskas Sai Karthik**, second-year Computer Science Engineering undergraduate at **KL University, Hyderabad** (Roll No: `2510030295`, CGPA: `9.6`). Built with modern geometric typography, dark obsidian/charcoal surfaces, acid-lime (`#A5FF50`) accents, and responsive layout scaling across all devices.
 
-**Quick Navigation:** [Live Deployments](#-live-deployments) &bull; [Candidate Overview](#-candidate-overview) &bull; [Academic Credentials](#-academic-credentials--standing) &bull; [Certifications](#-industry-certifications--job-simulations) &bull; [Skills](#-core-technical-skills) &bull; [Projects](#-verified-github-repositories--deployments) &bull; [Design System](#-design-tokens--visual-system) &bull; [Local Development](#️-local-development)
+**Quick Navigation:** [Live Deployments](#-live-deployments) &bull; [Candidate Overview](#-candidate-overview) &bull; [Academic Credentials](#-academic-credentials--standing) &bull; [Certifications](#-industry-certifications--job-simulations) &bull; [Skills](#-core-technical-skills) &bull; [Projects](#-verified-github-repositories--deployments) &bull; [Performance](#-performance--accessibility) &bull; [Design System](#-design-tokens--visual-system) &bull; [Local Development](#️-local-development)
 
 ---
 
@@ -178,6 +178,7 @@ python scripts/generate_resume_pdf.py
 
 ### 3. Verify Syntax & PDF Output
 ```bash
+npx -p typescript tsc --noEmit src/data/resume.ts
 node -c data/portfolio-data.js
 node -c data/resume-data.js
 node -c js/modules/resume-modal.js
